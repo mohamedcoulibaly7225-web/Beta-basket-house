@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    transition: all.2s linear;
+    text-decoration: none;
+    border: none;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 8%;
+    height: 50px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+header .logo {
+    color: #ea1f33;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+header .logo span {
+    color: #000;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu li {
+    list-style: none;
+    margin: 0 15px;
+}
+
+.menu li a {
+    font-size: 17px;
+    color: #000;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.menu li a:hover {
+    color: #ea1f33;
+}
+
+header button {
+    background-color: #22cf1c;
+    cursor: pointer;
+    color: #fff;
+    padding: 5px 25px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+#chaussures {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.section_title1 {
+    text-transform: uppercase;
+    position: relative;
+    font-size: 25px;
+    margin-top: 85px;
+}
+
+.section_title1:before {
+    position: absolute;
+    left: 10px;
+    bottom: 0;
+    content: "";
+    background-color: #ea1f33;
+    width: 100%;
+    height: 5px;
+    border-radius: 6px;
+}
+
+.section_title1:after {
+    position: absolute;
+    top: 0;
+    left: -10px;
+    content: "";
+    background-color: #ea1f33;
+    width: 100%;
+    height: 5px;
+    border-radius: 6px;
+}
+
+.images {
+    margin: 100px auto;
+    padding: 0 8%;
+}
+
+.images ul {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.images li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2.665%;
+    transition: 0.5s;
+    height: 300px;
+    width: 28%;
+}
+
+.images li div {
+    width: 100%;
+    height: 60%;
+    margin-bottom: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.images li div img {
+    height: 100%;
+    width: 100%;
+}
+
+.images a:hover {
+    transform: scale(1.1);
+    
+}
+
+.images li span {
+    color: #000;
+    font-size: 18px;
+}
+
+#chaussures li span.prix {
+    color: #ea1f33;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#chaussures li a {
+    background-color: #ea1f33;
+    color: #fff;
+    padding: 5px 20px;
+    font-size: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
+
+footer h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon {
+    font-size: 2em;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #00aced;
+    /* couleur au survol (par exemple, bleu pour WhatsApp) */
+}
+
+.social-icon i {
+    margin: 0;
+}
+
+/* Par exemple, WhatsApp en vert, Instagram en violet, etc. */
+.social-icon:nth-child(1):hover {
+    color: #3b5998;
+}
+
+/* Facebook */
+.social-icon:nth-child(2):hover {
+    color: #25D366;
+}
+
+/* WhatsApp */
+.social-icon:nth-child(3):hover {
+    color: #000000;
+}
+
+/* TikTok */
+.social-icon:nth-child(4):hover {
+    color: #E1306C;
+}
+
+/* Instagram */
+.social-icon:nth-child(5):hover {
+    color: #FFFC00;
+}
+
+/* Snapchat */
+
+.menu_toggle {
+    display: none;
+}
+
+.H1:hover,
+.P:hover {
+    color: red;
+}
+
+/*Responsive*/
+@media (max-width:745px) {
+    header {
+        padding: 0 10px;
+    }
+
+    header .menu {
+        display: none;
+    }
+
+    #home {
+        padding: 0 10px;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    #home .left,
+    #home .right {
+        width: 90%;
+    }
+
+    #home h1 {
+        margin-top: 300px;
+    }
+
+    .right {
+        margin-top: 50px;
+        width: 60%;
+    }
+
+    .images li {
+        width: 100%;
+    }
+
+    .menu_toggle {
+        height: 50px;
+        width: 50px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .menu_toggle span {
+        width: 35px;
+        background-color: #ea1f33;
+        height: 5px;
+        border-radius: 6px;
+        transition: 0.5s;
+    }
+
+    .menu_toggle span.active {
+        width: 0px;
+    }
+
+    .menu_toggle::before {
+        position: absolute;
+        content: "";
+        width: 20px;
+        height: 5px;
+        background-color: #ea1f33;
+        transform: translateY(10px);
+        border-radius: 6px;
+        transition: 0.5s;
+    }
+
+    .menu_toggle.active::before {
+        width: 28px;
+        transform: rotate(45deg);
+    }
+
+    .menu_toggle::after {
+        position: absolute;
+        content: "";
+        width: 20px;
+        height: 5px;
+        background-color: #ea1f33;
+        transform: translateY(-10px);
+        border-radius: 6px;
+        transition: 0.5s;
+    }
+
+    .menu_toggle.active::after {
+        width: 28px;
+        transform: rotate(-45deg);
+    }
+
+    header .menu.responsive {
+        position: absolute;
+        top: 50px;
+        left: 0;
+        display: flex;
+        width: 100%;
+        height: 50px;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        z-index: 2;
+        background-color: #e4de8cb6;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .section_title1 {
+        margin-top: 80px;
+    }
+
+}
+
+@media screen and (max-width:390PX) {
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 20;
+        background-color: #e4de8cb6;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 10px 8%;
+        height: 180px;
+        box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+        flex-direction: column-reverse;
+        flex-wrap: nowrap;
+    }
+
+    #home {
+        margin-top: 100px;
+    }
+
+    header .menu.responsive {
+        top: 180px;
+        height: 120px;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    .section_title1 {
+        margin-top: 220px;
+    }
+}
